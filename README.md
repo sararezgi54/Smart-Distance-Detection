@@ -66,6 +66,7 @@ This project was designed and tested using Tinkercad Circuits.
 
 **Simulation Link: **
 https://www.tinkercad.com/things/3dlPLu3PXQV-fabulous-waasa-robo.
+Simulation Video [view demo](Smart_Distance_Detection_Simulation.mp4)
 
 ## Future Improvements
 
