@@ -60,6 +60,12 @@ This project demonstrates an Arduino-based distance detection system using an HC
 - Servo Library
 
 ---
+## Simulation
+
+This project was designed and tested using Tinkercad Circuits.
+
+**Simulation Link: **
+https://www.tinkercad.com/things/3dlPLu3PXQV-fabulous-waasa-robo.
 
 ## Future Improvements
 
